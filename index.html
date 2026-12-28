@@ -12,7 +12,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 Figtree,"App
 h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}img{display:block}
 .in{max-width:860px;margin:auto;padding-inline:22px}
 /* Same proportions as the narrow view, enlarged on big screens */
-@media(min-width:1200px){body{zoom:.95}}@media(min-width:1600px){body{zoom:1.09}}@media(min-width:2200px){body{zoom:1.32}}
+@media(min-width:1200px){body{zoom:1.045}}@media(min-width:1600px){body{zoom:1.2}}@media(min-width:2200px){body{zoom:1.45}}
 section{padding-block:clamp(34px,4vw,52px)}section~section{padding-top:0}section~section>.in::before{content:"";display:block;border-top:1px solid var(--line);margin-bottom:clamp(34px,4vw,52px)}
 h2{font-size:clamp(22px,2.2vw,25px);line-height:1.2;font-weight:700;letter-spacing:-.01em;margin-bottom:16px}h3{font-size:16px;line-height:1.4;font-weight:600}
 a{color:var(--accent);text-underline-offset:3px}button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.soft{color:var(--soft)}
@@ -31,7 +31,7 @@ h1{font-size:clamp(34px,5vw,42px);line-height:1.05;letter-spacing:-.025em;font-w
 .me{width:100%;height:auto;max-width:280px;justify-self:end;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:12px;border:1px solid var(--line)}
 @media(max-width:620px){.top{grid-template-columns:minmax(0,1fr)}.me{order:-1;width:min(56%,220px);justify-self:start}}
 </style>
-<div class="bar" id="bar"><nav class="in" aria-label="Sections"><a href="#publications">Publications</a><a href="#education">Education</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></nav><i id="prog"></i></div>
+<div class="bar" id="bar"><nav class="in" aria-label="Sections"><a href="#publications">Publications</a><a href="#education">Education</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><i id="prog"></i></div>
 <header class="in"><div class="top"><div>
 <h1>Janghun Park<span lang="ko">박장훈</span></h1>
 <p class="role">Ph.D. candidate in Mechanical Engineering, Korea University</p>
@@ -74,20 +74,20 @@ h1{font-size:clamp(34px,5vw,42px);line-height:1.05;letter-spacing:-.025em;font-w
 <div class="row"><p class="soft">December 2026</p><div><h3>Visiting Researcher, Rutgers University, USA</h3><p>Department of Mechanical and Aerospace Engineering, hosted by Prof. Jingang Yi</p><ul class="pts"><li>Joint study on interpretable human-state estimation for knee-exoskeleton assistance in simulated welding tasks</li><li>Experiment setup, sensor integration, model development and data analysis for real-time activity and posture estimation</li></ul></div></div>
 <div class="row"><p class="soft">March 2023 – present</p><div><h3>Graduate Researcher, BiRC Laboratory</h3><p>Korea University, and UNIST until 2024, advised by Prof. Joonbum Bae</p><ul class="pts"><li><b>Soft sensors and electronics:</b> liquid-metal pressure and tactile sensors, with reliable connections for wearable and robotic systems</li><li><b>Wearable human-state estimation:</b> learning-based recognition of motion and lower-limb kinematics, toward wearable robot control</li><li><b>Soft haptic interfaces:</b> fully soft actuators that give tactile feedback for human–machine interaction</li></ul></div></div>
 </div></section>
-<style>.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 44px}.two .row{grid-template-columns:minmax(0,1fr);padding:14px 0}.two h2{margin-bottom:12px}</style>
-<section id="teaching"><div class="in"><div class="two"><div><h2>Teaching and leadership</h2>
-<div class="row"><h3>Teaching Assistant, Dynamics</h3><p class="soft">Korea University (September – December 2025). Gave lectures every two to three weeks.</p></div>
-<div class="row"><h3>Mentor, Dynamics for International Students</h3><p class="soft">Korea University (September – December 2025). Mentored in English.</p></div>
-<div class="row"><h3>Teaching Assistant, Mechatronics</h3><p class="soft">Korea University (March – June 2025). Gave lectures every two to three weeks.</p></div>
-<div class="row"><h3>Teaching Assistant, Vibrations</h3><p class="soft">UNIST (March – June 2024)</p></div>
-<div class="row"><h3>Soft Group Leader, BiRC Laboratory</h3><p class="soft">Organized meetings and presentation schedules for 14 members.</p></div>
-</div><div><h2>Skills</h2>
-<div class="row"><h3>Deep learning</h3><p class="soft">PyTorch, time-series sensor data, motion recognition, kinematics estimation</p></div>
-<div class="row"><h3>Electronics and embedded systems</h3><p class="soft">PCB design (EasyEDA), ESP32, Arduino, Bluetooth, multi-sensor synchronization</p></div>
-<div class="row"><h3>Design, fabrication and simulation</h3><p class="soft">Soft and liquid-metal sensors, 3D printing, laser processing, Inventor, SolidWorks, ANSYS FEA</p></div>
-<div class="row"><h3>Programming and visualization</h3><p class="soft">Python, MATLAB, Blender</p></div>
-<div class="row"><h3>Languages</h3><p class="soft">Korean (native), English (professional working proficiency)</p></div>
-</div></div></div></section>
+<section id="teaching"><div class="in"><h2>Teaching and leadership</h2>
+<div class="row"><p class="soft">September – December 2025</p><div><h3>Teaching Assistant, Dynamics</h3><p>Korea University. Gave lectures every two to three weeks.</p></div></div>
+<div class="row"><p class="soft">September – December 2025</p><div><h3>Mentor, Dynamics for International Students</h3><p>Korea University. Mentored in English.</p></div></div>
+<div class="row"><p class="soft">March – June 2025</p><div><h3>Teaching Assistant, Mechatronics</h3><p>Korea University. Gave lectures every two to three weeks.</p></div></div>
+<div class="row"><p class="soft">March – June 2024</p><div><h3>Teaching Assistant, Vibrations</h3><p>UNIST</p></div></div>
+<div class="row"><p class="soft">Lab leadership</p><div><h3>Soft Group Leader, BiRC Laboratory</h3><p>Organized meetings and presentation schedules for 14 members.</p></div></div>
+</div></section>
+<section id="skills"><div class="in"><h2>Skills</h2>
+<div class="row"><h3>Deep learning</h3><p>PyTorch, time-series sensor data, motion recognition, kinematics estimation</p></div>
+<div class="row"><h3>Electronics and embedded systems</h3><p>PCB design (EasyEDA), ESP32, Arduino, Bluetooth, multi-sensor synchronization</p></div>
+<div class="row"><h3>Design, fabrication and simulation</h3><p>Soft and liquid-metal sensors, 3D printing, laser processing, Inventor, SolidWorks, ANSYS FEA</p></div>
+<div class="row"><h3>Programming and visualization</h3><p>Python, MATLAB, Blender</p></div>
+<div class="row"><h3>Languages</h3><p>Korean (native), English (professional working proficiency)</p></div>
+</div></section>
 <style>.links{display:flex;flex-wrap:wrap;gap:0 22px}.links a{min-height:44px;display:flex;align-items:center}</style>
 <section id="media"><div class="in"><h2>Media coverage</h2><p>Korean media on the ACS Sensors paper, November – December 2026</p><div class="links"><a href="https://www.ytn.co.kr/_ln/0105_202612050125013485">YTN Science (TV interview)</a><a href="https://www.fnnews.com/news/202611252115387374">Financial News</a><a href="https://www.veritas-a.com/news/articleView.html?idxno=639258">Veritas Alpha</a><a href="https://www.industrynews.co.kr/news/articleView.html?idxno=90231">Industry News</a><a href="https://www.asiatime.co.kr/article/20261125500379">Asia Times</a><a href="http://www.dailysmart.co.kr/news/articleView.html?idxno=133117">Smart Economy</a><a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=327433">Point Daily</a><a href="https://www.newstnt.com/news/articleView.html?idxno=730466">NewsTNT</a><a href="http://www.enewstoday.co.kr/news/articleView.html?idxno=2496982">eNewsToday</a></div></div></section></main>
 <style>footer{background:var(--tint);border-top:1px solid var(--line);padding-block:clamp(34px,4vw,52px)}.mail{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-bottom:14px}.mail a{font-size:20px;font-weight:600}</style>
